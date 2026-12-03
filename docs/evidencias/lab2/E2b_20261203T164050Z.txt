@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E004 · repo=Samubrr/reservasalud · rama=main · commit=2cd27a5 · hora=2026-12-03T16:40:50Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/Samubrr/reservasalud/rulesets
+
+[{"id":28582706,"name":"proteger-main","target":"branch","source_type":"Repository","source":"Samubrr/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5YRQ3-zgG0IzI","_links":{"self":{"href":"https://api.github.com/repos/Samubrr/reservasalud/rulesets/28582706"},"html":{"href":"https://github.com/Samubrr/reservasalud/rules/28582706"}},"created_at":"2026-12-02T17:24:25.454+01:00","updated_at":"2026-12-02T17:24:25.511+01:00"}]
+== CÓDIGO DE SALIDA: 0
