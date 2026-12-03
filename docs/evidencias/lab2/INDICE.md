@@ -1,0 +1,7 @@
+# Índice de evidencias · Lab 2 · E004
+
+| ID | Qué demuestra | Archivo | Commit | Enlace (PR, ejecución del pipeline o Release) |
+|---|---|---|---|---|
+| E1 | Versiones del equipo | [E1_20261203T164010Z.txt](E1_20261203T164010Z.txt) | `2cd27a5` |  |
+| E2 | Push directo a main rechazado por el ruleset | [E2_20261203T164029Z.txt](E2_20261203T164029Z.txt) | `0dfa24d` |  |
+| E2b | Ruleset activo en el repositorio | [E2b_20261203T164050Z.txt](E2b_20261203T164050Z.txt) | `2cd27a5` |  |
