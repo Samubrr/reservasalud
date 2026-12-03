@@ -1,0 +1,23 @@
+== EVIDENCIA E3 · alumno=E004 · repo=Samubrr/reservasalud · rama=docs/bitacora-sesion-1 · commit=2854e05 · hora=2026-12-03T17:36:35Z
+== QUÉ DEMUESTRA: Reserva creada, historial y SMS en Mailpit
+== ORDEN: bash -c curl -s -X POST localhost:18000/citas -H "content-type: application/json" -d "{\"paciente\":\"Paciente Prueba E3\",\"telefono\":\"600111444\",\"especialidad\":\"cardiologia\",\"inicio\":\"2026-12-15T11:00:00\"}"; echo; curl -s localhost:18000/pacientes/600111444/citas; echo; curl -s localhost:18025/api/v1/messages | python3 -m json.tool | grep -E "\"(Address|Snippet)\""
+
+{"id":5,"profesional":"Dra. Lucía Ferrer","especialidad":"cardiologia","inicio":"2026-12-15T11:00:00","fin":"2026-12-15T11:45:00"}
+[{"id":5,"profesional":"Dra. Lucía Ferrer","especialidad":"cardiologia","inicio":"2026-12-15T11:00:00","fin":"2026-12-15T11:45:00","estado":"activa"}]
+                "Address": "avisos@reservasalud.test"
+                    "Address": "600111444@sms.reservasalud.test"
+            "Snippet": "ReservaSalud: cita de cardiologia el 15/12/2026 a las 11:00 con Dra. Luc\u00eda Ferrer. Ref. 5"
+                "Address": "avisos@reservasalud.test"
+                    "Address": "34600111222@sms.reservasalud.test"
+            "Snippet": "ReservaSalud: cita de cardiologia el 08/12/2026 a las 10:00 con Dra. Carmen Ib\u00e1\u00f1ez. Ref. 4"
+                "Address": "avisos@reservasalud.test"
+                    "Address": "34600111222@sms.reservasalud.test"
+            "Snippet": "ReservaSalud: cita de cardiologia el 08/12/2026 a las 10:00 con Dr. Andr\u00e9s Molina. Ref. 3"
+                "Address": "avisos@reservasalud.test"
+                    "Address": "34600111222@sms.reservasalud.test"
+            "Snippet": "ReservaSalud: cita de cardiologia el 08/12/2026 a las 10:00 con Dra. Luc\u00eda Ferrer. Ref. 2"
+                "Address": "avisos@reservasalud.test"
+                    "Address": "600111333@sms.reservasalud.test"
+            "Snippet": "ReservaSalud: cita de dermatologia el 14/12/2026 a las 10:00 con Dr. Pablo Santos. Ref. 1"
+
+== CÓDIGO DE SALIDA: 0
