@@ -100,13 +100,15 @@ class ServicioCitas:
                 ocupado = conn.execute(
                     text(
                         "SELECT count(*) FROM citas WHERE profesional_id = :p"
-                        " AND inicio = :i AND estado = 'activa'"
+                        " AND estado = 'activa'"
+                        " AND inicio < :f AND fin > :i"
                     ),
-                    {"p": p.id, "i": inicio},
+                    {"p": p.id, "i": inicio, "f": fin},
                 ).scalar()
                 if ocupado == 0:
                     elegido = p
                     break
+
             if elegido is None:
                 raise HTTPException(status_code=409, detail="No hay profesionales libres")
             nuevo_id = conn.execute(
@@ -182,12 +184,14 @@ class ServicioCitas:
                     f" WHERE telefono = '{tel}' ORDER BY inicio"
                 )
             ).all()
+
             resultado = []
             for f in filas:
                 nombre = conn.execute(
                     text("SELECT nombre FROM profesionales WHERE id = :id"),
                     {"id": f.profesional_id},
                 ).scalar()
+
                 resultado.append(
                     {
                         "id": f.id,
@@ -198,4 +202,5 @@ class ServicioCitas:
                         "estado": f.estado,
                     }
                 )
+
         return resultado
