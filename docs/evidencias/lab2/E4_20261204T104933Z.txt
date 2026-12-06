@@ -1,0 +1,6 @@
+== EVIDENCIA E4 · alumno=E004 · repo=Samubrr/reservasalud · rama=main · commit=cb02ce7 · hora=2026-12-04T10:49:33Z
+== QUÉ DEMUESTRA: Línea base de SonarQube Cloud en main
+== ORDEN: curl -s https://sonarcloud.io/api/measures/component?component=Samubrr_reservasalud&metricKeys=ncloc,sqale_index,sqale_debt_ratio,sqale_rating,vulnerabilities,security_hotspots,duplicated_lines_density
+
+{"component":{"id":"AaJAk77ulz40UWWJZMg_","key":"Samubrr_reservasalud","name":"reservasalud","qualifier":"TRK","measures":[{"metric":"duplicated_lines_density","value":"0.0","bestValue":true},{"metric":"ncloc","value":"622"},{"metric":"vulnerabilities","value":"9","bestValue":false},{"metric":"sqale_debt_ratio","value":"0.2","bestValue":false},{"metric":"security_hotspots","value":"0","bestValue":true},{"metric":"sqale_index","value":"36","bestValue":false},{"metric":"sqale_rating","value":"1.0","bestValue":true}]}}
+== CÓDIGO DE SALIDA: 0
