@@ -37,6 +37,14 @@ También se comprobaron los límites de apertura (08:00) y último inicio permit
 
 La implementación rechaza la cancelación cuando faltan menos de 24 horas para el inicio de la cita, devolviendo HTTP 409. Esta comprobación depende de la fecha y hora reales de ejecución, por lo que no se añadió en esta parte una prueba automatizada estable. Se retomará en la Parte G, donde se podrá controlar el tiempo.
 
+### F.3 — Comparación entre las dos revisiones
+
+Nuestra revisión detectó la inyección SQL mediante las pruebas de caracterización: comprobamos el comportamiento vulnerable y verificamos que la consulta parametrizada lo corregía. Copilot no identificó esta vulnerabilidad.
+
+En cambio, Copilot señaló problemas que nuestra revisión inicial no había destacado, como posibles condiciones de carrera al reservar o cancelar citas, incompatibilidades con fechas que incluyen zona horaria, fallos de SMTP después de guardar los cambios y consultas N+1 en el historial. Contrastamos estas observaciones con el código y las clasificamos según la evidencia disponible.
+
+Las pruebas de caracterización nos permitieron comprobar el comportamiento real del servicio y distinguir los defectos demostrables de las recomendaciones que dependían del contexto. No medimos cuánto tiempo habría llevado revisar todas las afirmaciones de Copilot sin esas pruebas, por lo que no podemos dar una cifra exacta; habría sido necesario inspeccionar el código y ejecutar comprobaciones específicas para cada observación.
+
 ## Sesión 3 (Partes G y H)
 
 ## Sesión 4 (Partes I y J)
