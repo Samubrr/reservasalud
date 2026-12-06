@@ -25,6 +25,19 @@ C.4 — Cálculo del ratio de deuda técnica: L = 622 líneas, D = 36 minutos y 
 C.5 — La consulta normal devolvió la cita del teléfono solicitado, mientras que la petición manipulada devolvió citas de varios pacientes, confirmando una inyección SQL en `ServicioCitas.historial`. Se asignó severidad crítica por la exposición de datos de salud; el plazo de corrección es de 48 horas. SonarQube detectó la vulnerabilidad en C.1 y la clasificó como Blocker. Se creó un borrador privado de security advisory en GitHub. La vulnerabilidad queda sin corregir para abordarla mediante una prueba de regresión en la Parte E.
 
 ## Sesión 2 (Partes D a F)
+### E.3 — Horario: partición de equivalencia y valores límite
+
+Se creó `tests/caracterizacion/test_horario.py` para comprobar las clases de equivalencia y los valores límite del horario de reservas. Se probaron horas anteriores a la apertura, dentro del horario, posteriores al último inicio permitido, minutos no múltiplos de 15 y reservas en fin de semana.
+
+También se comprobaron los límites de apertura (08:00) y último inicio permitido (19:30). La prueba adicional confirmó que una cita de cardiología a las 19:30 es aceptada y termina a las 20:15.
+
+**Resultado:** 9 pruebas superadas.
+
+### E.4 — Regla de cancelación con 24 horas de antelación
+
+La implementación rechaza la cancelación cuando faltan menos de 24 horas para el inicio de la cita, devolviendo HTTP 409. Esta comprobación depende de la fecha y hora reales de ejecución, por lo que no se añadió en esta parte una prueba automatizada estable. Se retomará en la Parte G, donde se podrá controlar el tiempo.
+
 ## Sesión 3 (Partes G y H)
 
 ## Sesión 4 (Partes I y J)
+
