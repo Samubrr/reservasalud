@@ -9,3 +9,4 @@
 | E4 | Línea base de SonarQube Cloud en main | [E4_20261204T104933Z.txt](E4_20261204T104933Z.txt) | `cb02ce7` |  |
 | E11a | Prueba de fuego: dos contratos rotos | [E11a_20261208T094550Z.txt](E11a_20261208T094550Z.txt) | `7c0235a` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261208T094619Z.txt](E11b_20261208T094619Z.txt) | `7c0235a` |  |
+| E13b | G1 y G2 en verde tras eliminar python-multipart | [E13b_20261208T174313Z.txt](E13b_20261208T174313Z.txt) | `f891cb1` | [Ejecución del pipeline](https://github.com/Samubrr/reservasalud/actions/runs/48120689912) |
