@@ -12,3 +12,4 @@
 | E13b | G1 y G2 en verde tras eliminar python-multipart | [E13b_20261208T174313Z.txt](E13b_20261208T174313Z.txt) | `f891cb1` | [Ejecución del pipeline](https://github.com/Samubrr/reservasalud/actions/runs/48120689912) |
 | E12a | G0: Gitleaks bloquea un secreto | [E12a_20261208T181349Z.txt](E12a_20261208T181349Z.txt) | `08bced9` |  |
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261208T182148Z.txt](E12b_20261208T182148Z.txt) | `cbd7401` |  |
+| E14a | G1: Semgrep bloquea SQL construida con cadenas | [E14a_20261208T184003Z.txt](E14a_20261208T184003Z.txt) | `86f55ff` | [PR de prueba #15](https://github.com/Samubrr/reservasalud/pull/15) |
