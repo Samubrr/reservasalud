@@ -2,7 +2,6 @@
 
 from sqlalchemy import Engine, text
 
-
 PROFESIONALES_INICIALES = [
     ("Dra. Lucía Ferrer", "cardiologia"),
     ("Dr. Andrés Molina", "cardiologia"),
@@ -35,9 +34,7 @@ def inicializar_bd(engine: Engine) -> None:
             )
         )
 
-        cantidad = conn.execute(
-            text("SELECT count(*) FROM profesionales")
-        ).scalar_one()
+        cantidad = conn.execute(text("SELECT count(*) FROM profesionales")).scalar_one()
 
         if cantidad == 0:
             for nombre, especialidad in PROFESIONALES_INICIALES:

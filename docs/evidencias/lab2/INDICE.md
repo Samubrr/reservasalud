@@ -7,3 +7,5 @@
 | E2b | Ruleset activo en el repositorio | [E2b_20261203T164050Z.txt](E2b_20261203T164050Z.txt) | `2cd27a5` |  |
 | E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261203T173635Z.txt](E3_20261203T173635Z.txt) | `2854e05` |  |
 | E4 | Línea base de SonarQube Cloud en main | [E4_20261204T104933Z.txt](E4_20261204T104933Z.txt) | `cb02ce7` |  |
+| E11a | Prueba de fuego: dos contratos rotos | [E11a_20261208T094550Z.txt](E11a_20261208T094550Z.txt) | `7c0235a` |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261208T094619Z.txt](E11b_20261208T094619Z.txt) | `7c0235a` |  |

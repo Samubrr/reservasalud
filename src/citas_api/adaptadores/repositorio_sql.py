@@ -37,10 +37,7 @@ class RepositorioCitasSQL:
                 {"especialidad": especialidad},
             ).all()
 
-        return [
-            Profesional(id=f.id, nombre=f.nombre, especialidad=f.especialidad)
-            for f in filas
-        ]
+        return [Profesional(id=f.id, nombre=f.nombre, especialidad=f.especialidad) for f in filas]
 
     def citas_activas_de(self, profesional_id: int) -> list[Cita]:
         with self._engine.connect() as conn:

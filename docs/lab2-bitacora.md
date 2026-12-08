@@ -12,7 +12,7 @@ B.3 — Probé tres solicitudes inválidas para comprobar las validaciones de re
 
 Revisé los métodos `reservar` y `cancelar` de `servicio_citas.py` e identifiqué sus condiciones de rechazo, códigos HTTP y mensajes.
 
-Probé en `/docs` tres solicitudes inválidas por motivos distintos: especialidad desconocida, teléfono ausente y teléfono no válido. Las tres fueron rechazadas con HTTP 422. 
+Probé en `/docs` tres solicitudes inválidas por motivos distintos: especialidad desconocida, teléfono ausente y teléfono no válido. Las tres fueron rechazadas con HTTP 422.
 B.4: dibujé el mapa de componentes de la reserva. Identifiqué tres dependencias externas de ServicioCitas —PostgreSQL, Mailpit y el reloj del sistema— y concluí que se pueden sustituir o simular para probar reservar sin arrancar Docker.
 C.1 — Línea base de SonarQube Cloud en la rama main: 622 líneas de código, mantenibilidad A con 0 issues abiertos, deuda técnica de 36 minutos y ratio de deuda del 0,2 %. Se detectaron 9 incidencias de seguridad, 0 hotspots pendientes de revisión (100 % revisados) y 0,0 % de duplicaciones.
 
@@ -46,6 +46,7 @@ En cambio, Copilot señaló problemas que nuestra revisión inicial no había de
 Las pruebas de caracterización nos permitieron comprobar el comportamiento real del servicio y distinguir los defectos demostrables de las recomendaciones que dependían del contexto. No medimos cuánto tiempo habría llevado revisar todas las afirmaciones de Copilot sin esas pruebas, por lo que no podemos dar una cifra exacta; habría sido necesario inspeccionar el código y ejecutar comprobaciones específicas para cada observación.
 
 ## Sesión 3 (Partes G y H)
+**Observación H.2 — Dependencias transitivas:** Al introducir una dependencia prohibida, también se rompe el contrato de los casos de uso aunque no se haya modificado `aplicacion/`. Esto ocurre porque el análisis considera las dependencias transitivas: una capa puede alcanzar una dependencia prohibida indirectamente a través de otros módulos. Por tanto, no basta con evitar imports directos; hay que controlar el grafo completo de dependencias entre capas.
 
 ## Sesión 4 (Partes I y J)
 

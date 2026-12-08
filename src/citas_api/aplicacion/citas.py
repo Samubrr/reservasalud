@@ -1,6 +1,6 @@
 """Casos de uso de las citas. Reciben sus dependencias por el constructor (inyección)."""
 
-from citas_api.dominio.agenda import Franja, solapa
+from citas_api.dominio.agenda import Franja
 from citas_api.dominio.errores import CitaNoEncontrada, SinDisponibilidad
 from citas_api.dominio.modelos import Cita, comprobar_cancelable, validar_solicitud
 from citas_api.dominio.puertos import Notificador, Reloj, RepositorioCitas
@@ -25,9 +25,7 @@ class ReservarCita:
         inicio: str,
     ) -> Cita:
         ahora = self._reloj.ahora()
-        tel, ini, fin = validar_solicitud(
-            paciente, telefono, especialidad, inicio, ahora
-        )
+        tel, ini, fin = validar_solicitud(paciente, telefono, especialidad, inicio, ahora)
 
         for prof in self._repo.profesionales_de(especialidad):
             nueva = Franja(prof.id, ini, fin)
@@ -37,12 +35,9 @@ class ReservarCita:
             ]
 
             if not any(
-                nueva.inicio < franja.fin and franja.inicio < nueva.fin
-                for franja in ocupadas
+                nueva.inicio < franja.fin and franja.inicio < nueva.fin for franja in ocupadas
             ):
-                cita = self._repo.guardar(
-                    Cita(None, prof, paciente, tel, especialidad, ini, fin)
-                )
+                cita = self._repo.guardar(Cita(None, prof, paciente, tel, especialidad, ini, fin))
                 self._notificador.enviar(
                     tel,
                     "Cita confirmada",

@@ -3,7 +3,6 @@ from datetime import datetime, time, timedelta
 
 from citas_api.dominio.errores import DatosNoValidos, OperacionNoPermitida
 
-
 DURACIONES = {
     "cardiologia": 45,
     "dermatologia": 30,
@@ -89,6 +88,4 @@ def comprobar_cancelable(cita: Cita, ahora: datetime) -> None:
         raise OperacionNoPermitida("No se puede cancelar una cita pasada")
 
     if cita.inicio - ahora < ANTELACION_CANCELAR:
-        raise OperacionNoPermitida(
-            "La cita debe cancelarse con al menos 24 horas de antelación"
-        )
+        raise OperacionNoPermitida("La cita debe cancelarse con al menos 24 horas de antelación")
