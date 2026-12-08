@@ -12,7 +12,7 @@ B.3 — Probé tres solicitudes inválidas para comprobar las validaciones de re
 
 Revisé los métodos `reservar` y `cancelar` de `servicio_citas.py` e identifiqué sus condiciones de rechazo, códigos HTTP y mensajes.
 
-Probé en `/docs` tres solicitudes inválidas por motivos distintos: especialidad desconocida, teléfono ausente y teléfono no válido. Las tres fueron rechazadas con HTTP 422. 
+Probé en `/docs` tres solicitudes inválidas por motivos distintos: especialidad desconocida, teléfono ausente y teléfono no válido. Las tres fueron rechazadas con HTTP 422.
 B.4: dibujé el mapa de componentes de la reserva. Identifiqué tres dependencias externas de ServicioCitas —PostgreSQL, Mailpit y el reloj del sistema— y concluí que se pueden sustituir o simular para probar reservar sin arrancar Docker.
 C.1 — Línea base de SonarQube Cloud en la rama main: 622 líneas de código, mantenibilidad A con 0 issues abiertos, deuda técnica de 36 minutos y ratio de deuda del 0,2 %. Se detectaron 9 incidencias de seguridad, 0 hotspots pendientes de revisión (100 % revisados) y 0,0 % de duplicaciones.
 
@@ -48,4 +48,3 @@ Las pruebas de caracterización nos permitieron comprobar el comportamiento real
 ## Sesión 3 (Partes G y H)
 
 ## Sesión 4 (Partes I y J)
-
