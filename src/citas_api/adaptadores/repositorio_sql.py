@@ -110,13 +110,12 @@ class RepositorioCitasSQL:
         with self._engine.connect() as conn:
             filas = conn.execute(
                 text(
-                    "SELECT c.id, c.profesional_id, p.nombre, c.paciente, "
-                    "c.telefono, c.especialidad, c.inicio, c.fin, c.estado "
-                    "FROM citas c JOIN profesionales p "
-                    "ON p.id = c.profesional_id "
-                    "WHERE c.telefono = :telefono ORDER BY c.inicio"
-                ),
-                {"telefono": telefono},
+                    f"SELECT c.id, c.profesional_id, p.nombre, c.paciente, "
+                    f"c.telefono, c.especialidad, c.inicio, c.fin, c.estado "
+                    f"FROM citas c JOIN profesionales p "
+                    f"ON p.id = c.profesional_id "
+                    f"WHERE c.telefono = '{telefono}' ORDER BY c.inicio"
+                )
             ).all()
 
         return [self._convertir(f) for f in filas]
