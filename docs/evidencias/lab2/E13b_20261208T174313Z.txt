@@ -1,0 +1,10 @@
+== EVIDENCIA E13b · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=f891cb1 · hora=2026-12-08T17:43:13Z
+== QUÉ DEMUESTRA: G1 y G2 en verde tras eliminar python-multipart
+== ORDEN: gh pr checks
+
+G1 · Build, estilo, arquitectura y pruebas	pass	43s	https://github.com/Samubrr/reservasalud/actions/runs/48120689912/job/147670130217	
+G1 · SAST (Semgrep)	pass	18s	https://github.com/Samubrr/reservasalud/actions/runs/48120689912/job/147670130129	
+G1 · SCA (Trivy)	pass	13s	https://github.com/Samubrr/reservasalud/actions/runs/48120689912/job/147670129518	
+G2 · SonarQube Cloud (Sonar way)	pass	52s	https://github.com/Samubrr/reservasalud/actions/runs/48120689912/job/147670688249	
+
+== CÓDIGO DE SALIDA: 0
