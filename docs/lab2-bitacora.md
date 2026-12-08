@@ -46,5 +46,7 @@ En cambio, Copilot señaló problemas que nuestra revisión inicial no había de
 Las pruebas de caracterización nos permitieron comprobar el comportamiento real del servicio y distinguir los defectos demostrables de las recomendaciones que dependían del contexto. No medimos cuánto tiempo habría llevado revisar todas las afirmaciones de Copilot sin esas pruebas, por lo que no podemos dar una cifra exacta; habría sido necesario inspeccionar el código y ejecutar comprobaciones específicas para cada observación.
 
 ## Sesión 3 (Partes G y H)
+**Observación H.2 — Dependencias transitivas:** Al introducir una dependencia prohibida, también se rompe el contrato de los casos de uso aunque no se haya modificado `aplicacion/`. Esto ocurre porque el análisis considera las dependencias transitivas: una capa puede alcanzar una dependencia prohibida indirectamente a través de otros módulos. Por tanto, no basta con evitar imports directos; hay que controlar el grafo completo de dependencias entre capas.
 
 ## Sesión 4 (Partes I y J)
+
