@@ -49,4 +49,3 @@ Las pruebas de caracterización nos permitieron comprobar el comportamiento real
 **Observación H.2 — Dependencias transitivas:** Al introducir una dependencia prohibida, también se rompe el contrato de los casos de uso aunque no se haya modificado `aplicacion/`. Esto ocurre porque el análisis considera las dependencias transitivas: una capa puede alcanzar una dependencia prohibida indirectamente a través de otros módulos. Por tanto, no basta con evitar imports directos; hay que controlar el grafo completo de dependencias entre capas.
 
 ## Sesión 4 (Partes I y J)
-
