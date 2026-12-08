@@ -23,10 +23,7 @@ from citas_api.dominio.errores import (
 )
 from citas_api.dominio.modelos import DURACIONES
 
-DATABASE_URL = os.environ.get(
-    "DATABASE_URL",
-    "postgresql+psycopg://reservasalud:reservasalud@localhost:15432/reservasalud",
-)
+DATABASE_URL = os.environ["DATABASE_URL"]
 
 engine = create_engine(DATABASE_URL)
 inicializar_bd(engine)
