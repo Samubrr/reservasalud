@@ -14,3 +14,4 @@
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261208T182148Z.txt](E12b_20261208T182148Z.txt) | `cbd7401` |  |
 | E14a | G1: Semgrep bloquea SQL construida con cadenas | [E14a_20261208T184003Z.txt](E14a_20261208T184003Z.txt) | `86f55ff` | [PR de prueba #15](https://github.com/Samubrr/reservasalud/pull/15) |
 | E12a | Gitleaks bloquea un token ficticio aleatorio | [E12a_20261209T103012Z.txt](E12a_20261209T103012Z.txt) | `be8a9db` |  |
+| E12b | import-linter bloquea una dependencia de SQLAlchemy en dominio | [E12b_20261209T104255Z.txt](E12b_20261209T104255Z.txt) | `c4fa433` |  |
