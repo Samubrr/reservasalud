@@ -49,3 +49,5 @@ Las pruebas de caracterización nos permitieron comprobar el comportamiento real
 
 ## Sesión 4 (Partes I y J)
 
+
+<!-- Prueba inocua para verificar la protección de fusión G3. -->
