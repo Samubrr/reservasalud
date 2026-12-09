@@ -15,3 +15,5 @@
 | E14a | G1: Semgrep bloquea SQL construida con cadenas | [E14a_20261208T184003Z.txt](E14a_20261208T184003Z.txt) | `86f55ff` | [PR de prueba #15](https://github.com/Samubrr/reservasalud/pull/15) |
 | E12a | Gitleaks bloquea un token ficticio aleatorio | [E12a_20261209T103012Z.txt](E12a_20261209T103012Z.txt) | `be8a9db` |  |
 | E12b | import-linter bloquea una dependencia de SQLAlchemy en dominio | [E12b_20261209T104255Z.txt](E12b_20261209T104255Z.txt) | `c4fa433` |  |
+| E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261209T104937Z.txt](E14b_20261209T104937Z.txt) | `da32b82` | [PR de prueba #16](https://github.com/Samubrr/reservasalud/pull/16) |
+| E14c | G3: estado del PR sin aprobación | [E14c_20261209T104955Z.txt](E14c_20261209T104955Z.txt) | `da32b82` | [PR de prueba #16](https://github.com/Samubrr/reservasalud/pull/16) |
