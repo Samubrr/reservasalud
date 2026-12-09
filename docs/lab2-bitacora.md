@@ -90,7 +90,3 @@ En esta parte se trabajó con herramientas destinadas al análisis de dependenci
 La actividad incluyó la instalación y comprobación de herramientas como **Syft, Grype y Trivy**. Syft permite obtener un inventario de componentes del proyecto; Grype analiza ese inventario en busca de vulnerabilidades conocidas; y Trivy proporciona análisis de vulnerabilidades sobre dependencias y otros componentes compatibles.
 
 También se revisó el procedimiento de descarga de las herramientas y la comprobación de la integridad de los archivos mediante sus sumas SHA-256. Esta comprobación permite contrastar que los archivos descargados coinciden con los valores esperados, en lugar de confiar únicamente en que la descarga haya finalizado correctamente.
-
-En la copia actual del repositorio no se ha localizado el script de instalación ni una evidencia con las versiones o los resultados concretos de esa ejecución. Por ello, no se consignan versiones, valores SHA-256 ni un resultado detallado de instalación que no pueda respaldarse con los registros disponibles.
-
-**Resultado:** se deja constancia del trabajo de instalación y verificación de las herramientas de análisis. La descripción de sus funciones y del procedimiento de comprobación queda registrada, mientras que los datos específicos de la ejecución se omiten al no estar disponibles en las evidencias revisadas.
