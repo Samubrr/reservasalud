@@ -1,0 +1,26 @@
+== EVIDENCIA E9 · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=b701f93 · hora=2026-12-09T11:56:05Z
+== QUÉ DEMUESTRA: Refactorización por pasos y caracterización en verde sin el servicio heredado
+== ORDEN: bash -c git log --oneline origin/main..HEAD; ls src/citas_api/servicio_citas.py 2>&1; pytest -m caracterizacion -q
+
+b701f93 docs: incorporar evidencias E14b y E14c de G3
+cd1b66e docs: registrar evidencia E12b de import-linter
+c4fa433 docs: registrar evidencia E12a de Gitleaks
+be8a9db docs: registrar evidencia E14a de Semgrep
+56e0b02 docs: registrar evidencia E12b de import-linter
+cbd7401 docs: registrar evidencia E12a de Gitleaks
+08bced9 ci(g3): configurar propietarios del código
+f7011b0 docs(evidence): registrar E13b de CI
+f891cb1 fix(deps): eliminar python-multipart sin uso
+1b8d523 fix: actualiza python-multipart por vulnerabilidades
+6702424 fix: elimina credencial por defecto de configuración
+c7ef0ef fix: corrige clave de organización de SonarCloud
+3644865 ci: gates G0, G1 y G2 del plan de ACS
+fb5e86a docs: añade observación sobre dependencias transitivas
+2c65c54 ci: añade configuración de pre-commit y corrige formato
+4bcbd50 build: añade contratos de arquitectura con import-linter
+7c0235a refactor: separar citas en puertos y adaptadores
+ls: cannot access 'src/citas_api/servicio_citas.py': No such file or directory
+.............................                                            [100%]
+29 passed in 2.32s
+
+== CÓDIGO DE SALIDA: 0

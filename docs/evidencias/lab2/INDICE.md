@@ -17,3 +17,10 @@
 | E12b | import-linter bloquea una dependencia de SQLAlchemy en dominio | [E12b_20261209T104255Z.txt](E12b_20261209T104255Z.txt) | `c4fa433` |  |
 | E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261209T104937Z.txt](E14b_20261209T104937Z.txt) | `da32b82` | [PR de prueba #16](https://github.com/Samubrr/reservasalud/pull/16) |
 | E14c | G3: estado del PR sin aprobación | [E14c_20261209T104955Z.txt](E14c_20261209T104955Z.txt) | `da32b82` | [PR de prueba #16](https://github.com/Samubrr/reservasalud/pull/16) |
+| E5 | Hotspot, bus factor y complejidad del diagnóstico en main (cb02ce7) | [E5_20261209T113551Z.txt](E5_20261209T113551Z.txt) | `b701f93` |  |
+| E6 | Pruebas de caracterización tras los cambios | [E6_20261209T114019Z.txt](E6_20261209T114019Z.txt) | `b701f93` |  |
+| E7b | Regresión de inyección SQL en historial: la consulta parametrizada no expone citas de otros pacientes | [E7b_20261209T114725Z.txt](E7b_20261209T114725Z.txt) | `b701f93` |  |
+| E7a | Prueba de inyección SQL en historial contra la versión vulnerable: devuelve citas de otros pacientes | [E7a_20261209T115158Z.txt](E7a_20261209T115158Z.txt) | `56a457e` |  |
+| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261209T115605Z.txt](E9_20261209T115605Z.txt) | `b701f93` |  |
+| E10a | Medición de suites con cinco ejecuciones por tipo | [E10a_20261209T122412Z.txt](E10a_20261209T122412Z.txt) | `b701f93` |  |
+| E10b | Pruebas unitarias sin servicios Docker | [E10b_20261209T122523Z.txt](E10b_20261209T122523Z.txt) | `b701f93` |  |

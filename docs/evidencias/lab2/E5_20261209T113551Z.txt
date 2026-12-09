@@ -1,0 +1,47 @@
+== EVIDENCIA E5 · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=b701f93 · hora=2026-12-09T11:35:51Z
+== QUÉ DEMUESTRA: Hotspot, bus factor y complejidad del diagnóstico en main (cb02ce7)
+== ORDEN: bash -c echo "== Archivos con más cambios en cb02ce7 =="; git log --format= --name-only cb02ce7 | grep -v "^$" | sort | uniq -c | sort -rn | head -8; echo "== Autores de servicio_citas.py =="; git shortlog -sn cb02ce7 -- src/citas_api/servicio_citas.py; echo "== Historial de los últimos 15 mensajes =="; git log -15 --format=%s cb02ce7; echo "== Complejidad de reservar en la versión anterior al refactor =="; git show 7c0235a^:src/citas_api/servicio_citas.py | ruff check --select C901 --stdin-filename src/citas_api/servicio_citas.py -
+
+== Archivos con más cambios en cb02ce7 ==
+     10 src/citas_api/servicio_citas.py
+      3 src/citas_api/main.py
+      2 requirements.txt
+      2 requirements.in
+      2 docs/lab2-bitacora.md
+      2 docs/evidencias/lab2/INDICE.md
+      1 tests/caracterizacion/test_ejemplo_reservar.py
+      1 tests/caracterizacion/conftest.py
+== Autores de servicio_citas.py ==
+     8	Marta Ruiz
+     2	Óscar Lema
+== Historial de los últimos 15 mensajes ==
+Merge pull request #6 from Samubrr/docs/bitacora-sesion-1
+docs: registra evidencia E3 de reserva
+Merge pull request #5 from Samubrr/docs/ia-y-evidencias
+docs: añade declaración IA y evidencias E1 E2 E2b
+Merge pull request #4 from Samubrr/ci/dependabot
+ci: configurar Dependabot para pip y github-actions
+Merge pull request #2 from Samubrr/chore/plantilla-pr
+chore: activar la plantilla de Pull Request
+chore: punto de partida del Lab 2
+feat(dominio): módulo agenda para la refactorización
+hotfix horario hasta 19:30
+docs: README
+quitar espacios del teléfono también en el historial
+wip justificantes
+no permitir fines de semana
+== Complejidad de reservar en la versión anterior al refactor ==
+C901 `reservar` is too complex (13 > 10)
+  --> src/citas_api/servicio_citas.py:67:9
+   |
+65 |                     )
+66 |
+67 |     def reservar(self, datos):
+   |         ^^^^^^^^
+68 |         esp = datos.get("especialidad")
+69 |         if esp not in DURACIONES:
+   |
+
+Found 1 error.
+
+== CÓDIGO DE SALIDA: 1

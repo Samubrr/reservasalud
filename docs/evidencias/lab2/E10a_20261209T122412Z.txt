@@ -1,0 +1,18 @@
+== EVIDENCIA E10a · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=b701f93 · hora=2026-12-09T12:24:12Z
+== QUÉ DEMUESTRA: Medición de suites con cinco ejecuciones por tipo
+== ORDEN: bash scripts/medir_suites.sh
+
+29 passed, 8 deselected in 2.75s
+29 passed, 8 deselected in 2.42s
+29 passed, 8 deselected in 2.33s
+29 passed, 8 deselected in 2.28s
+29 passed, 8 deselected in 2.33s
+8 passed, 29 deselected in 0.31s
+8 passed, 29 deselected in 0.38s
+8 passed, 29 deselected in 0.38s
+8 passed, 29 deselected in 0.33s
+8 passed, 29 deselected in 0.32s
+car 29 pruebas · media 2.119 s · 73.1 ms/prueba
+uni 8 pruebas · media 0.027 s · 3.4 ms/prueba
+
+== CÓDIGO DE SALIDA: 0
