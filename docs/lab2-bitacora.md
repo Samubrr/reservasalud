@@ -51,7 +51,14 @@ Las pruebas de caracterización nos permitieron comprobar el comportamiento real
 
 ### F.4 — Revisión de los PR de plan y caracterización
 
-**Pendiente:** revisar los PR de Juanmi correspondientes al plan y a la caracterización cuando estén publicados. No se considera completado todavía.
+Se revisaron los dos Pull Requests de Juanmi, ambos fusionados en el repositorio:
+
+- **PR #11 — `docs(calidad): plan de ACS v0.1 y ADR-0001`:** se revisó el plan de ACS y se identificaron aspectos que necesitan revisión, como la duplicación de apartados, los requisitos de calidad sin objetivos medibles, los criterios incompletos de Quality Gates y la actualización del estado de los controles de seguridad. Se publicaron cuatro comentarios de revisión utilizando Conventional Comments (`issue:`, `suggestion:` y `question:`).
+
+- **PR #13 — `test: caracterización de citas-api`:** se revisaron las pruebas de reserva, cancelación, historial y horarios. Se identificaron tres aspectos para revisar: el posible solapamiento de citas de cardiología asignadas a una misma profesional, la finalización de citas a las 20:15 y la dependencia de `datetime.now()` en una prueba. Se publicaron tres comentarios utilizando Conventional Comments (`issue:`, `question:` y `suggestion:`).
+
+**Resultado:** se completó la revisión de ambos PR y se publicaron siete comentarios con observaciones y propuestas de mejora. Los comentarios quedan registrados en GitHub. Las observaciones se trasladaron a los autores para su valoración; no se consideran corregidas hasta comprobar los cambios correspondientes.
+
 
 ## Sesión 3 (Partes G y H)
 
