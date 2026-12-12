@@ -1,0 +1,45 @@
+== EVIDENCIA E7a · alumno=E004 · repo=Samubrr/reservasalud · rama= · commit=56a457e · hora=2026-12-09T11:51:58Z
+== QUÉ DEMUESTRA: Prueba de inyección SQL en historial contra la versión vulnerable: devuelve citas de otros pacientes
+== ORDEN: pytest -q tests/caracterizacion/test_seguridad_historial.py
+
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__ test_historial_no_permite_inyeccion_sql_para_ver_citas_de_otros_pacientes ___
+
+cliente = <starlette.testclient.TestClient object at 0x7427c8d9b770>
+
+    def test_historial_no_permite_inyeccion_sql_para_ver_citas_de_otros_pacientes(cliente):
+        telefono_ajeno = "+34600111222"
+        telefono_atacante = "+34600999888"
+    
+        reserva_ajena = cliente.post(
+            "/citas",
+            json=solicitud(telefono=telefono_ajeno, inicio=dia_laborable(hora=10).isoformat()),
+        )
+        reserva_atacante = cliente.post(
+            "/citas",
+            json=solicitud(
+                telefono=telefono_atacante,
+                inicio=dia_laborable(hora=11).isoformat(),
+            ),
+        )
+    
+        assert reserva_ajena.status_code == 201
+        assert reserva_atacante.status_code == 201
+    
+        telefono_manipulado = "'%09OR%091=1--"
+        respuesta = cliente.get(f"/pacientes/{telefono_manipulado}/citas")
+    
+        assert respuesta.status_code == 200
+>       assert respuesta.json() == []
+E       AssertionError: assert [{'id': 1, 'p...:00:00', ...}] == []
+E         
+E         Left contains 2 more items, first extra item: {'id': 1, 'profesional': 'Dr. Pablo Santos', 'especialidad': 'dermatologia', 'inicio': '2026-12-16T10:00:00', ...}
+E         Use -v to get more diff
+
+tests/caracterizacion/test_seguridad_historial.py:27: AssertionError
+=========================== short test summary info ============================
+FAILED tests/caracterizacion/test_seguridad_historial.py::test_historial_no_permite_inyeccion_sql_para_ver_citas_de_otros_pacientes
+1 failed in 0.50s
+
+== CÓDIGO DE SALIDA: 1

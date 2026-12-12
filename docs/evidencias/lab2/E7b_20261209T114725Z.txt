@@ -1,0 +1,8 @@
+== EVIDENCIA E7b · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=b701f93 · hora=2026-12-09T11:47:25Z
+== QUÉ DEMUESTRA: Regresión de inyección SQL en historial: la consulta parametrizada no expone citas de otros pacientes
+== ORDEN: pytest -q tests/caracterizacion/test_seguridad_historial.py
+
+.                                                                        [100%]
+1 passed in 0.36s
+
+== CÓDIGO DE SALIDA: 0

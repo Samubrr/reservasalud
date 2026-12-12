@@ -1,0 +1,86 @@
+== EVIDENCIA E12b · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=c4fa433 · hora=2026-12-09T10:42:55Z
+== QUÉ DEMUESTRA: import-linter bloquea una dependencia de SQLAlchemy en dominio
+== ORDEN: git commit -m test: comprobar bloqueo de import-linter
+
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+ruff check...............................................................Failed
+- hook id: ruff-check
+- exit code: 1
+- files were modified by this hook
+
+E402 Module level import not at top of file
+  --> src/citas_api/dominio/modelos.py:93:1
+   |
+91 |         raise OperacionNoPermitida("La cita debe cancelarse con al menos 24 horas de antelación")
+92 |
+93 | from sqlalchemy import text
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+94 |
+95 | _E12B_PRUEBA = text
+   |
+help: Move module level imports to top of file
+
+Found 2 errors (1 fixed, 1 remaining).
+
+ruff format..............................................................Failed
+- hook id: ruff-format
+- files were modified by this hook
+
+1 file reformatted
+
+Detect hardcoded secrets.................................................Passed
+Contratos de arquitectura (import-linter)................................Failed
+- hook id: import-linter
+- exit code: 1
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲ 
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 24 files, 31 dependencies.
+-----------------------------------
+
+Capas: api > adaptadores > aplicacion > dominio KEPT
+El dominio no conoce frameworks ni infraestructura BROKEN
+Los casos de uso solo hablan con puertos, no con tecnología BROKEN
+
+Contracts: 1 kept, 2 broken.
+
+
+----------------
+Broken contracts
+----------------
+
+El dominio no conoce frameworks ni infraestructura
+--------------------------------------------------
+
+citas_api.dominio is not allowed to import sqlalchemy:
+
+-   citas_api.dominio.modelos -> sqlalchemy (l.94)
+
+
+Los casos de uso solo hablan con puertos, no con tecnología
+-----------------------------------------------------------
+
+citas_api.aplicacion is not allowed to import sqlalchemy:
+
+-   citas_api.aplicacion.citas -> citas_api.dominio.modelos (l.5)
+    citas_api.dominio.modelos -> sqlalchemy (l.94)
+
+
+== CÓDIGO DE SALIDA: 1

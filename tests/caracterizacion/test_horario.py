@@ -61,6 +61,4 @@ def test_cardiologia_a_las_1930_termina_a_las_2015(cliente):
     )
 
     assert respuesta.status_code == 201
-    assert respuesta.json()["fin"] == inicio.replace(
-        hour=20, minute=15
-    ).isoformat()
+    assert respuesta.json()["fin"] == inicio.replace(hour=20, minute=15).isoformat()

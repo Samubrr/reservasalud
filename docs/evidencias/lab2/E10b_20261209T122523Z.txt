@@ -1,0 +1,25 @@
+== EVIDENCIA E10b · alumno=E004 · repo=Samubrr/reservasalud · rama=ci/gates-g0-g2 · commit=b701f93 · hora=2026-12-09T12:25:23Z
+== QUÉ DEMUESTRA: Pruebas unitarias sin servicios Docker
+== ORDEN: .venv/bin/pytest -m not caracterizacion -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/sbernabeu/proyectos/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/sbernabeu/proyectos/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0, anyio-4.16.0, platformdirs-4.14.10
+collecting ... collected 37 items / 29 deselected / 8 selected
+
+tests/unit/test_api.py::test_api_cancelar_cita_inexistente_devuelve_404 PASSED [ 12%]
+tests/unit/test_api.py::test_api_reserva_con_especialidad_no_valida_devuelve_422 PASSED [ 25%]
+tests/unit/test_citas.py::test_reservar_sin_profesionales_lanza_error_y_no_notifica PASSED [ 37%]
+tests/unit/test_citas.py::test_cancelar_cita_inexistente_lanza_error_y_no_notifica PASSED [ 50%]
+tests/unit/test_citas.py::test_cancelar_cita_con_menos_de_24_horas_se_rechaza PASSED [ 62%]
+tests/unit/test_citas.py::test_cancelar_cita_con_exactamente_24_horas_se_permite PASSED [ 75%]
+tests/unit/test_citas.py::test_cancelar_cita_pasada_se_rechaza PASSED    [ 87%]
+tests/unit/test_citas.py::test_cancelar_cita_con_24_horas_y_un_minuto_se_permite PASSED [100%]
+
+======================= 8 passed, 29 deselected in 0.32s =======================
+
+== CÓDIGO DE SALIDA: 0
